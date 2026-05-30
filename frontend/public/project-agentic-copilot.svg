@@ -1,0 +1,35 @@
+<svg width="1200" height="760" viewBox="0 0 1200 760" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="760" rx="36" fill="#07131B"/>
+  <rect x="28" y="28" width="1144" height="704" rx="28" fill="url(#bg)" stroke="rgba(54,223,255,0.24)"/>
+  <rect x="72" y="76" width="250" height="608" rx="24" fill="#0C1C26" stroke="#16394B"/>
+  <rect x="356" y="76" width="772" height="128" rx="24" fill="#0D2230" stroke="#194860"/>
+  <rect x="356" y="228" width="372" height="220" rx="24" fill="#0A1923" stroke="#1A4356"/>
+  <rect x="756" y="228" width="372" height="220" rx="24" fill="#0A1923" stroke="#1A4356"/>
+  <rect x="356" y="472" width="772" height="212" rx="24" fill="#09161F" stroke="#183D52"/>
+  <circle cx="118" cy="128" r="24" fill="#36DFFF" fill-opacity="0.18"/>
+  <circle cx="184" cy="128" r="24" fill="#4F8CFF" fill-opacity="0.18"/>
+  <circle cx="250" cy="128" r="24" fill="#36DFFF" fill-opacity="0.1"/>
+  <rect x="100" y="202" width="190" height="16" rx="8" fill="#2A5E75"/>
+  <rect x="100" y="240" width="148" height="12" rx="6" fill="#1C4358"/>
+  <rect x="100" y="286" width="190" height="16" rx="8" fill="#2A5E75"/>
+  <rect x="100" y="324" width="138" height="12" rx="6" fill="#1C4358"/>
+  <rect x="100" y="370" width="190" height="16" rx="8" fill="#2A5E75"/>
+  <rect x="100" y="408" width="154" height="12" rx="6" fill="#1C4358"/>
+  <rect x="396" y="116" width="182" height="18" rx="9" fill="#D8F7FF" fill-opacity="0.9"/>
+  <rect x="396" y="152" width="256" height="12" rx="6" fill="#4A8BA5"/>
+  <rect x="396" y="272" width="134" height="14" rx="7" fill="#36DFFF" fill-opacity="0.85"/>
+  <rect x="396" y="306" width="286" height="10" rx="5" fill="#35647A"/>
+  <rect x="396" y="336" width="250" height="10" rx="5" fill="#24495C"/>
+  <rect x="796" y="272" width="170" height="14" rx="7" fill="#4F8CFF" fill-opacity="0.85"/>
+  <rect x="796" y="306" width="274" height="10" rx="5" fill="#35647A"/>
+  <rect x="796" y="336" width="230" height="10" rx="5" fill="#24495C"/>
+  <path d="M396 614C468 546.667 540 512.167 612 510.5C684 508.833 756 551.167 828 637.5C900 593.167 972 557.333 1044 530" stroke="#36DFFF" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="612" cy="510" r="10" fill="#36DFFF"/>
+  <circle cx="828" cy="638" r="10" fill="#4F8CFF"/>
+  <defs>
+    <linearGradient id="bg" x1="42" y1="44" x2="1098" y2="692" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0B1A24"/>
+      <stop offset="1" stop-color="#07131B"/>
+    </linearGradient>
+  </defs>
+</svg>

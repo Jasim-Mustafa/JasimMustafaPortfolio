@@ -1,0 +1,18 @@
+<svg width="1200" height="760" viewBox="0 0 1200 760" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="760" rx="36" fill="#061019"/>
+  <rect x="38" y="38" width="1124" height="684" rx="30" fill="#0A1822" stroke="#163A4D"/>
+  <rect x="86" y="86" width="1028" height="114" rx="24" fill="#0D2331"/>
+  <rect x="86" y="230" width="1028" height="436" rx="24" fill="#091720" stroke="#163A4D"/>
+  <rect x="126" y="126" width="184" height="18" rx="9" fill="#D8F8FF"/>
+  <rect x="126" y="160" width="130" height="10" rx="5" fill="#467A92"/>
+  <rect x="126" y="286" width="388" height="48" rx="16" fill="#0E2430" stroke="#1A445A"/>
+  <rect x="126" y="354" width="388" height="48" rx="16" fill="#0E2430" stroke="#1A445A"/>
+  <rect x="126" y="422" width="388" height="48" rx="16" fill="#0E2430" stroke="#1A445A"/>
+  <rect x="126" y="490" width="388" height="48" rx="16" fill="#0E2430" stroke="#1A445A"/>
+  <rect x="562" y="286" width="500" height="252" rx="24" fill="#0C1E29" stroke="#1A445A"/>
+  <path d="M610 482C664 402 718 352 772 332C826 312 880 342 934 422C970 456 1006 478 1042 488" stroke="#36DFFF" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="772" cy="332" r="10" fill="#4F8CFF"/>
+  <circle cx="934" cy="422" r="10" fill="#36DFFF"/>
+  <rect x="562" y="568" width="500" height="44" rx="14" fill="#0E2430" stroke="#1A445A"/>
+  <rect x="126" y="590" width="388" height="18" rx="9" fill="#2B566A"/>
+</svg>

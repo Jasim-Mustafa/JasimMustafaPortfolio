@@ -1,0 +1,26 @@
+{
+  "name": "backend",
+  "version": "1.0.0",
+  "description": "AgenticAI backend runtime",
+  "main": "server.js",
+  "scripts": {
+    "dev": "node --watch server.js",
+    "start": "node server.js",
+    "check": "node --check app.js && node --check server.js && node --check config/env.js && node --check modules/health/health.controller.js && node --check modules/profile/profile.model.js && node --check modules/experience/experience.model.js && node --check modules/skills/skills.model.js && node --check modules/projects/project.model.js && node --check modules/services/service.model.js && node --check modules/testimonials/testimonial.model.js && node --check modules/contact/contact-message.model.js && node --check modules/ai/ai-session.model.js && node --check modules/ai/ai-message.model.js && node --check modules/ai/ai.validation.js && node --check modules/ai/mcp-client.service.js && node --check modules/ai/ai.service.js && node --check modules/ai/ai.controller.js && node --check modules/ai/ai.routes.js && node --check modules/workflow/workflow-run.model.js && node --check modules/workflow/tool-execution.model.js && node --check shared/errors/validation-error.js && node --check shared/validators/common.validators.js",
+    "test": "echo \"No tests configured yet\""
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "helmet": "^8.2.0",
+    "mongoose": "^9.6.3",
+    "pino": "^10.3.1",
+    "pino-http": "^11.0.0",
+    "pino-pretty": "^13.1.3"
+  }
+}
